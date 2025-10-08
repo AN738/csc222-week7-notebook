@@ -17,7 +17,7 @@ public class SchoolDriver {
             if (school.getName().equalsIgnoreCase(searchName)) {
                 System.out.println("Found: " + school);
                 found = true;
-                
+
 
 
                 break;
